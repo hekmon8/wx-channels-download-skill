@@ -1,0 +1,4 @@
+interface:
+  display_name: "Download WeChat Channels"
+  short_description: "Download authorized WeChat Channels videos safely"
+  default_prompt: "Use $download-wechat-channels to download a WeChat Channels video I am authorized to save."
